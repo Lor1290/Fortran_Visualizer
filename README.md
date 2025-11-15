@@ -15,6 +15,9 @@ It all began as a joke among my friends, who told me to make an app similar to _
 
 This application is still in its early stages and, for now, it is discontinued. However, the goal is to emulate the behavior of _Desmos_, with a possible future implementation of OCR to directly compute and display equations without typing them.
 
+<br />
+<br />
+
 ## 🇮🇹 **ITALIANO**
 ### Pensateci...
 
