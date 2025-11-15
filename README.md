@@ -1,8 +1,8 @@
 # FORTRAN Visualizer
 
-<center>
+<div align="center">
 <img src="/FortranVisualizer0.1/MD_photo/logo.png" alt="FORTRAN LOGO" width="300" />
-</center>
+</div>
 
 # 🇬🇧 **ENGLISH** 
 
